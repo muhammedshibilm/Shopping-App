@@ -35,7 +35,7 @@ public class ProductController {
 
     @PutMapping("/product")
     public  Product updatedProduct(@RequestBody Product product){
-        service.updateProoduct(product);
+        service.updateProduct(product);
         return  product;
     }
 
